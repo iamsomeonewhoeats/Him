@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You 💖</title>
+    <style>
+        body {
+            background-color: #ffe6eb;
+            text-align: center;
+            font-family: 'Comic Sans MS', cursive;
+            margin-top: 80px;
+        }
+        .heart {
+            font-size: 28px;
+            color: red;
+            line-height: 1.2;
+            cursor: pointer;
+        }
+        #message {
+            display: none;
+            font-size: 26px;
+            color: #ff0066;
+            margin-top: 30px;
+        }
+        button {
+            font-size: 20px;
+            padding: 10px 20px;
+            margin: 10px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+        }
+        .yes { background-color: #ff4d6d; color: white; }
+        .no { background-color: #ccc; }
+    </style>
+</head>
+
+<body>
+
+<div class="heart" onclick="showMessage()">
+  **   **  
+ *  * *  * 
+*    *    *
+ *       *
+  *     *
+   *   *
+    * *
+     *
+</div>
+
+<div id="message">
+    Will you be my Valentine? 💖🥺<br><br>
+    <button class="yes" onclick="yes()">YES</button>
+    <button class="no" onclick="no()">NO</button>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+
+function yes() {
+    document.body.innerHTML = "<h1>YAYYY 💕😍</h1><h2>You just made me the happiest person!</h2>💖💖💖";
+}
+
+function no() {
+    alert("Wrong answer 😤💔 Try again!");
+}
+</script>
+
+</body>
+</html>
